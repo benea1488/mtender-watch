@@ -1,4 +1,4 @@
-# Achiziții publice importante — 2026-12-16 16:13 UTC
+# Achiziții publice importante — 2026-12-17 11:56 UTC
 _Praguri: ≥2 000 000 MDL bunuri/servicii  ≥5 000 000 MDL lucrări._
 
 ## 🏆 Contracte atribuite / finalizate (0)
@@ -6,26 +6,23 @@ _Praguri: ≥2 000 000 MDL bunuri/servicii  ≥5 000 000 MDL lucrări._
 _Nimic peste praguri în fereastra analizată._
 
 
-## 📣 Licitații noi / în derulare (7)
+## 📣 Licitații noi / în derulare (6)
 
-- **28.7 mln MDL** — Achiziționarea contoarelor de uz casnic  
-  Autoritate: SRL ”Chișinău-gaz” · openTender · CPV 38500000-0 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1797433511458](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797433511458)
-- **7.9 mln MDL** — Achiziționarea dispozitivului de iradiere a eritrocitelor în vederea realizării Programului National „Securitatea transfuzională şi autoasigurarea ţării cu produse sanguine”, pentru anul 2027   
-  Autoritate: CENTRUL PENTRU ACHIZITII PUBLICE CENTRALIZATE IN SANATATE · openTender · CPV 33100000-1 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1797434236839](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797434236839)
-- **6.4 mln MDL** — Achiziționarea tractoarelor și a echipamentelor atașabile acestora  
-  Autoritate: ÎM Regia EXDRUPO · openTender · CPV 34100000-8 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1797425747748](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797425747748)
-- **3.7 mln MDL** — ACHIZITIONAREA PRODUSELOR PETROLIERE PENTRU ANUL 2027  
-  Autoritate: Întreprinderea pentru silvicultură ,,TELENEȘTI” Î.S. · openTender · CPV 09200000-1 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1797413830657](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797413830657)
-- **2.4 mln MDL** — Serviciilor de analize și investigații medicale pentru anul 2027    
-  Autoritate: IMSP Spitalul raional Orhei · openTender · CPV 85140000-2 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1797413218324](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797413218324)
-- **2.4 mln MDL** — Achiziționarea produselor alimentare pentru Instituțiile de Educație Timpurie pentru perioada 01.01.2027-01.08.2027, orașul Drochia  
-  Autoritate: Primaria orasului Drochia · openTender · CPV 15800000-6 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1797427114707](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797427114707)
-- **2.3 mln MDL** — Macara cu platformă telescopică articulată pentru intervenții (autoturn)”  în cadrul proiectului „Reziliență integrată: abordarea în comun a provocărilor și soluțiilor privind situațiile de urgență” (RO), COD – ROMD00600 – UNCOSS, co-finanțat de Uniunea Europeană prin Programul Interreg NEXT România-Republica Moldova 2021-2027.  
-  Autoritate: Președintele Raionului Glodeni · openTender · CPV 34140000-0 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1797423036970](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797423036970)
+- **8.0 mln MDL** — Produse petroliere pentru anul 2027  
+  Autoritate: Asociatia de gospodarire a spatiilor verzi · openTender · CPV 09100000-0 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1797499663446](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797499663446)
+- **5.0 mln MDL** — Sistem de alarmă inteligent de notificare a incendiilor/dezastrelor pentru întreg raionul Nisporeni(în cadrul proiectului DARE-EU - Disaster Assistance and Response in Moldova, Bulgaria and Turkey BSB01060) Uniunea Europeană prin Programul Interreg VI-B NEXT Bazinul Mării Negre 2021–2027.  
+  Autoritate: Consiliul Raional Nisporeni · openTender · CPV 31600000-2 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1797489441726](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797489441726)
+- **3.2 mln MDL** — Servicii  de alimentare pentru elevii IPLT „Gaudeamus” în perioada 11.01.2027-23.12.2027.  
+  Autoritate: Liceul Teoretic Gaudeamus · openTender · CPV 55500000-5 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1797449154443](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797449154443)
+- **2.9 mln MDL** — Produse petroliere 2027  
+  Autoritate: ÎS Şoldăneşti · openTender · CPV 09100000-0 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1797498735022](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797498735022)
+- **2.7 mln MDL** — Tehnică de calcul și echipamente periferice - REPETAT  
+  Autoritate: BANCA NAȚIONALĂ A MOLDOVEI · openTender · CPV 30200000-1 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1797487251080](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797487251080)
+- **2.0 mln MDL** — Materiale de construcții și uz gospodăresc (acord-cadru)  
+  Autoritate: I.M. Regia "Autosalubritate" · openTender · CPV 44100000-1 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1797494781389](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797494781389)
