@@ -1,4 +1,4 @@
-# Achiziții publice importante — 2026-12-17 11:56 UTC
+# Achiziții publice importante — 2026-12-18 11:20 UTC
 _Praguri: ≥2 000 000 MDL bunuri/servicii  ≥5 000 000 MDL lucrări._
 
 ## 🏆 Contracte atribuite / finalizate (0)
@@ -6,23 +6,20 @@ _Praguri: ≥2 000 000 MDL bunuri/servicii  ≥5 000 000 MDL lucrări._
 _Nimic peste praguri în fereastra analizată._
 
 
-## 📣 Licitații noi / în derulare (6)
+## 📣 Licitații noi / în derulare (5)
 
-- **8.0 mln MDL** — Produse petroliere pentru anul 2027  
-  Autoritate: Asociatia de gospodarire a spatiilor verzi · openTender · CPV 09100000-0 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1797499663446](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797499663446)
-- **5.0 mln MDL** — Sistem de alarmă inteligent de notificare a incendiilor/dezastrelor pentru întreg raionul Nisporeni(în cadrul proiectului DARE-EU - Disaster Assistance and Response in Moldova, Bulgaria and Turkey BSB01060) Uniunea Europeană prin Programul Interreg VI-B NEXT Bazinul Mării Negre 2021–2027.  
-  Autoritate: Consiliul Raional Nisporeni · openTender · CPV 31600000-2 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1797489441726](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797489441726)
-- **3.2 mln MDL** — Servicii  de alimentare pentru elevii IPLT „Gaudeamus” în perioada 11.01.2027-23.12.2027.  
-  Autoritate: Liceul Teoretic Gaudeamus · openTender · CPV 55500000-5 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1797449154443](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797449154443)
-- **2.9 mln MDL** — Produse petroliere 2027  
-  Autoritate: ÎS Şoldăneşti · openTender · CPV 09100000-0 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1797498735022](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797498735022)
-- **2.7 mln MDL** — Tehnică de calcul și echipamente periferice - REPETAT  
-  Autoritate: BANCA NAȚIONALĂ A MOLDOVEI · openTender · CPV 30200000-1 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1797487251080](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797487251080)
-- **2.0 mln MDL** — Materiale de construcții și uz gospodăresc (acord-cadru)  
-  Autoritate: I.M. Regia "Autosalubritate" · openTender · CPV 44100000-1 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1797494781389](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797494781389)
+- **35.2 mln MDL** — Instalarea instalaţiilor de curățire şi inspecție (gări pentru lansarea şi primirea dispozitivelor de tip PIG) a GM ACB  
+  Autoritate: VESTMOLDTRANSGAZ · openTender · CPV 45200000-9 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1797578841027](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797578841027)
+- **15.0 mln MDL** — Achiziționarea vaccinului antigripal trivalent pentru sezonul gripal 2027/2028  
+  Autoritate: CENTRUL PENTRU ACHIZITII PUBLICE CENTRALIZATE IN SANATATE · openTender · CPV 33600000-6 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1797520112180](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797520112180)
+- **4.0 mln MDL** — Servicii de alimentație a elevilor din cadrul instituției de învățământ  IPLT ”Constantin Negruzzi” din str. Igor Vieru 6/2  mun.Chișinău, pentru perioada 01.01.2027-31.12.2027  
+  Autoritate: Instituţia Publică Constantin Negruzzi · openTender · CPV 55500000-5 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1797512953877](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797512953877)
+- **3.2 mln MDL** — 4 rezervoare de presiune din otel inoxidabil de 1000 dal pentru producerea vinurilor spumante  
+  Autoritate: ÎS „Combinatul de Vinuri de Calitate „Mileștii Mici” · openTender · CPV 42200000-8 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1797515163303](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797515163303)
+- **3.2 mln MDL** — Utilaje de prelucrare a alimentelor, a băuturilor şi a tutunului şi accesorii ale acestora  
+  Autoritate: ÎS „Combinatul de Vinuri de Calitate „Mileștii Mici” · openTender · CPV 42200000-8 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1797572601958](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1797572601958)
