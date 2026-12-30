@@ -1,4 +1,4 @@
-# Achiziții publice importante — 2026-12-29 13:41 UTC
+# Achiziții publice importante — 2026-12-30 12:49 UTC
 _Praguri: ≥2 000 000 MDL bunuri/servicii  ≥5 000 000 MDL lucrări._
 
 ## 🏆 Contracte atribuite / finalizate (0)
@@ -6,14 +6,20 @@ _Praguri: ≥2 000 000 MDL bunuri/servicii  ≥5 000 000 MDL lucrări._
 _Nimic peste praguri în fereastra analizată._
 
 
-## 📣 Licitații noi / în derulare (3)
+## 📣 Licitații noi / în derulare (5)
 
-- **6.9 mln MDL** — Lucrări de demolare a construcțiilor amplasate în mun. Bălți, str. Tudor Vladimirescu, 86 în contextul instituirii Direcției regionale de poliție Nord a Inspectoratului General al Poliției  
-  Autoritate: Inspectoratul General al Poliției · openTender · CPV 45100000-8 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1798534166009](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1798534166009)
-- **2.9 mln MDL** — Servicii de transportare a elevilor la IPLT „Mihai Eminescu” și IPLT „Alexandr Pușkin” din or. Anenii Noi și la IPG Ciobanovca  
-  Autoritate: Agenția Teritorială pentru Educație Anenii Noi · openTender · CPV 60100000-9 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1798468277520](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1798468277520)
-- **2.1 mln MDL** — Combustibili pentru anul 2027 (benzină, motorină, gaz lichefiat)  
-  Autoritate: Întreprinderea silvo-cinegetică Strășeni · openTender · CPV 09100000-0 · Termen oferte: ?  
-  [ocds-b3wdp1-MD-1798530541815](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1798530541815)
+- **30.0 mln MDL** — Lucrări de reparație capitală pentru amenajarea unei unități de primiri urgente (REPETAT)  
+  Autoritate: Serviciul medical al MAI · openTender · CPV 45200000-9 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1798631505162](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1798631505162)
+- **5.0 mln MDL** — Autocamion pentru transportarea materialelor (universal)  
+  Autoritate: S.A. Drumuri-Rîșcani · openTender · CPV 34100000-8 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1798628816976](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1798628816976)
+- **3.1 mln MDL** — Piele  
+  Autoritate: Centrul Republican Experimental Protezare, Ortopedie și Reabilitare · openTender · CPV 19100000-7 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1798568510717](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1798568510717)
+- **2.9 mln MDL** — Achiziționarea produselor alimentare pentru perioada Ianuarie-Iunie 2027-ATAS Centru-Vest Ungheni  
+  Autoritate: ATAS Centru-Vest · openTender · CPV 15800000-6 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1798554043998](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1798554043998)
+- **2.1 mln MDL** — Servicii de întreținere a drumurilor publice locale pe perioada iarnă-vară,r-nul Nisporeni, anul 2027   
+  Autoritate: Consiliul Raional Nisporeni · openTender · CPV 50800000-3 · Termen oferte: ?  
+  [ocds-b3wdp1-MD-1798612315185](https://mtender.gov.md/tenders/ocds-b3wdp1-MD-1798612315185)
